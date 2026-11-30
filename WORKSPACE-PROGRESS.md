@@ -11,7 +11,7 @@ Last updated: 2026-11-25 (Session 8: P18 deployed in Zoho except the widget - D2
 ## 1. PENDING (what is left)
 
 ### SUGGESTED NEXT (show this with the table below when the user says "resume the Lifetime Giving project")
-**Session 9 (2026-11-30): P18 DONE (widget uploaded by you, added to Accounts as related list "Lifetime Giving", verified on Visa Europe).** Next: finish the 26/11 checks (Failures tab in Chrome; one real Donation since 25/11 refreshed payer + soft credit), then P19 (read-only), P12 (you delete), P14 (your export), P11, P9, P6.
+**Session 9 (2026-11-30): P18 DONE (widget uploaded by you, added to Accounts as related list "Lifetime Giving", verified on Visa Europe).** 26/11 checks done 30/11 (no failures since 24/11; Contact gifts refresh). Next: P19 (read-only), P12 (you delete), P14 (your export), P11, P9, P6.
 Then: 26/11 checks (Failures tab clean after the big changed runs; Accounts blank 0; the 17 soft-credit Accounts filled; first real Donation after the trigger change refreshed payer + soft credit). Then P19, P12, P14, P11, P9, P6.
 
 **Older list (Session 7):**
@@ -80,6 +80,7 @@ Functions (14): `mlf_aggregate_contact_giving` (live = hardened 2026-10-27 versi
 6. COQL `select COUNT(id) from Contacts where Giving_Last_Updated = '<yesterday>'` (about 1,600+ a day: 1,721 on 11/11, 1,617 on 12/11). 1,665 on 23/11. Much lower = a nightly run failed: check Schedules > Failures.
 7. Accounts: COQL `Lifetime_Giving_Total is null` = 0; `= 0` 2,989 and `> 0` 447 (2026-11-24). Visa Europe 901783000002330577 baseline: £22,281.06 / YTD £553.69 / largest £4,000 2018-12-21 / first 2017-09-11 / last £553.69 2026-08-29.
 8. COQL `Giving_Last_Updated = '<yesterday>'` on Accounts: 700 a night (447 with gifts + 253 oldest).
+9. **Watch (from 30/11):** first real Donation with an Account or a soft credit created after 25/11 (COQL on Donation `Created_Time` > last check and `Account`/`Soft_Credit_Contact`/`Soft_Credit_Account` not null): its payer Account and soft-credit record should show the gift the same day (trigger) or next morning. None up to 30/11.
 
 ---
 
