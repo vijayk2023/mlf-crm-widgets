@@ -36,7 +36,8 @@
 - Health checks 30/11 all at baseline; 17 soft-credit Accounts filled (£107,170.00); no blanks.
 - 26/11 checks done 30/11: no schedule failures since 24/11; new Contact gifts refresh correctly. No Account/soft-credit gift since 25/11 yet: watch for it (WORKSPACE-PROGRESS health check 9).
 - P19 done 30/11: Benevity matched gifts count once per side (company direct, employee soft; employee's own gift direct). No change.
-- Next: P12 (user deletes), P14 (export), P11, P9, P6, P12 (user), P14 (export), P11, P9, P6.
+- P12 done 30/11: obsolete schedules/functions deleted by the user (incl. mlf_refresh_pages, mlf_aggregate_contact_giving_test, mlf_backfill_soft_credit_amount); 5 nightly schedules + 11 mlf_* functions remain.
+- Next: P14 (export), P11, P9, P6, P12 (user), P14 (export), P11, P9, P6.
 
 ## Current state (2026-11-25, Session 8)
 - **P18 deployed in Zoho except the widget (D25).** Live: `mlf_aggregate_contact_giving` and `mlf_aggregate_account_giving` write `Soft_Credit_Total` (blank Soft_Credit_Amount = whole gift); `mlf_donation_trigger_aggregation` also refreshes the payer Account and the soft-credit Contact/Account; `mlf_nightly_giving_refresh` picks up soft-credit Contacts in `changed`, counts soft credits in the budget, new mode `softcredit`; `mlf_nightly_account_giving_refresh` includes soft-credit Accounts. Every paste checked by fingerprint (live = repo before, editor = repo after), 0 errors.
