@@ -1,0 +1,6 @@
+string button.mlf_calculate_account_giving_history(String id)
+{
+// P21 (2026-11-30): behind the "Calculate Giving History" button on Accounts. Argument id = Accounts - Account Id.
+// Same as the Contacts button (mlf_calculate_giving_history), but for one Account; stampEmpty true = £0 when no gifts.
+return standalone.mlf_aggregate_account_giving(id,true);
+}
