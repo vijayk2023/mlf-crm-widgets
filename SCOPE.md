@@ -20,7 +20,7 @@ Show each donor's giving history on the Contact (Lifetime Giving widget) from to
 | 5. Edge cases (>200 donations, January YTD refresh) | >200 done (hardened function, up to 2,000); YTD fixed within ~2 weeks by goal 7 |
 | 7. Nightly refresh keeps Last Donation Date / totals current for every Contact (D20) | Live from 11/11/2026; statement budget D22; Failures tab clean from 25/11 |
 | 8. Duplicate-contact report (review only) | Done 2026-11-30: report built (189 groups); merge decisions = P20 (your review) |
-| 9. Accounts carry the same giving history as Contacts (peer #12, D21) | Done 2026-11-24: fields, functions, all Accounts filled, nightly 02:30 schedule (first night clean 25/11); widget on Accounts live 2026-11-30 (P18) |
+| 9. Accounts carry the same giving history as Contacts (peer #12, D21) | Done 2026-11-24: fields, functions, all Accounts filled, nightly 02:30 schedule (first night clean 25/11); widget on Accounts live 2026-11-30 (P18); manual "Calculate Giving History" button on Accounts 2026-11-30 (P21) |
 | 10. Soft credits: separate totals, partial amount, Benevity (peer #6, P16-P19) | P16 decided (D23, automatic creation); **P17 done 25/11 (D24): one per gift, Soft Credit Amount backfilled at 100% on 5,194 Donations, Soft Credit Total fields created**; **P18 done 30/11 (D25): Soft Credit Total live, widget on Contacts and Accounts**; **P19 done 30/11: Benevity matched gifts count once per side** |
 
 ## Success criteria

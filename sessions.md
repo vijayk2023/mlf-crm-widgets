@@ -38,6 +38,7 @@
 - P19 done 30/11: Benevity matched gifts count once per side (company direct, employee soft; employee's own gift direct). No change.
 - P12 done 30/11: obsolete schedules/functions deleted by the user (incl. mlf_refresh_pages, mlf_aggregate_contact_giving_test, mlf_backfill_soft_credit_amount); 5 nightly schedules + 11 mlf_* functions remain.
 - P14 done 30/11: duplicate report `data/duplicates_review.xlsx` (local) from the user's export; 189 groups (A 54 no-gift + donor, B 106 split giving, C 29). New P20: user reviews and decides merges.
+- P21 done 30/11: Accounts "Calculate Giving History" button (function `mlf_calculate_account_giving_history`), tested on Visa Europe. The `#` argument picker worked for Claude this time.
 - Next: P20 (user review), P11, P9, P6; watch for the first Account/soft-credit gift (health check 9)., P12 (user), P14 (export), P11, P9, P6.
 
 ## Current state (2026-11-25, Session 8)
