@@ -4,6 +4,11 @@ Newest first. One entry per meaningful change; commit labels follow `type(scope)
 (types `feat` `fix` `chore` `docs`; scopes `deluge` `widget` `crm` `docs`).
 Per-session status and next steps live in [sessions.md](sessions.md); the reasoning behind changes is in [decisions.md](decisions.md).
 
+## 2026-11-30 (Session 9) - P18 step 6, widget
+- `crm` user uploaded `widgets/lifetime_giving/dist/lifetime_giving.zip` (Developer Hub > Widgets > Lifetime Giving); user confirmed soft credits show on Contacts.
+- `crm` (Chrome, user OK): Accounts related list "Lifetime Giving" added (Visa Europe record > Add Related List > Widgets > Lifetime Giving > Install > Save). Verified on Visa Europe: £22,281.06 direct, YTD £553.69, largest £4,000, first 11 Sep 2017, soft credits £1,140.66, direct + soft £23,421.72. P18 closed.
+- `crm` health checks (read-only): Contacts soft 243 / £325,567.28; Accounts soft 17 / £107,170.00 (all filled); blank Lifetime Giving 0 (Contacts and Accounts); Contacts £0 9,700; stamped 1,220 (29/11), 1,509 (30/11); Accounts 700 (30/11); test records unchanged.
+
 ## 2026-11-25 (Session 8) - P18 soft credit totals
 - `feat(deluge)` e8668f8, 74057b2 (user approved changing the 5 live functions, incl. paying-Account refresh in the trigger): Soft_Credit_Total in both aggregate functions; trigger refreshes payer Account + soft-credit Contact/Account; nightly runs pick up soft-credit recipients and budget for them; `softcredit` mode; widget entity-aware with soft credit panel.
 - `crm` step 1 deployed: `mlf_aggregate_contact_giving` (live code fingerprint = repo before paste; pasted code fingerprint = repo file; 0 errors; saved). Test runs: test Contact 901783000002331815 unchanged + Soft_Credit_Total 0; soft-credited test Contact 901783000002343763 direct £15,470.75 unchanged, Soft_Credit_Total £16,486.79 (10) = COQL expectation. Verified by COQL.

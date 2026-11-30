@@ -31,7 +31,12 @@
 | Gillian Eatwell | 901783000002352993 | One £50 gift 2026-02-23: all of YTD, largest, first, last match it |
 
 ---
-## Current state (2026-11-25, Session 8) - READ THIS FIRST
+## Current state (2026-11-30, Session 9) - READ THIS FIRST
+- **P18 DONE.** Widget uploaded (user) and added to Accounts as related list "Lifetime Giving" (Claude, Chrome); verified on Visa Europe (direct £22,281.06, soft £1,140.66, combined £23,421.72). Contacts widget shows soft credits (user check).
+- Health checks 30/11 all at baseline; 17 soft-credit Accounts filled (£107,170.00); no blanks.
+- Next: Failures tab + one real Donation since 25/11 (read-only), then P19, P12 (user), P14 (export), P11, P9, P6.
+
+## Current state (2026-11-25, Session 8)
 - **P18 deployed in Zoho except the widget (D25).** Live: `mlf_aggregate_contact_giving` and `mlf_aggregate_account_giving` write `Soft_Credit_Total` (blank Soft_Credit_Amount = whole gift); `mlf_donation_trigger_aggregation` also refreshes the payer Account and the soft-credit Contact/Account; `mlf_nightly_giving_refresh` picks up soft-credit Contacts in `changed`, counts soft credits in the budget, new mode `softcredit`; `mlf_nightly_account_giving_refresh` includes soft-credit Accounts. Every paste checked by fingerprint (live = repo before, editor = repo after), 0 errors.
 - Filled: 243 Contacts with Soft_Credit_Total, sum GBP 325,567.28 = their soft-credited gifts (only Anonymous blank, by design). Accounts: Visa Europe done; the other soft-credit Accounts fill at 02:30 on 26/11.
 - **Widget NOT deployed yet** (step 6): zip rebuilt in repo (`widgets/lifetime_giving/dist/lifetime_giving.zip`), entity-aware (Contacts/Accounts), soft credit panel + "Direct + soft credits".
