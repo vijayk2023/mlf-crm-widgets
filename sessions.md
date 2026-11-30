@@ -37,7 +37,8 @@
 - 26/11 checks done 30/11: no schedule failures since 24/11; new Contact gifts refresh correctly. No Account/soft-credit gift since 25/11 yet: watch for it (WORKSPACE-PROGRESS health check 9).
 - P19 done 30/11: Benevity matched gifts count once per side (company direct, employee soft; employee's own gift direct). No change.
 - P12 done 30/11: obsolete schedules/functions deleted by the user (incl. mlf_refresh_pages, mlf_aggregate_contact_giving_test, mlf_backfill_soft_credit_amount); 5 nightly schedules + 11 mlf_* functions remain.
-- Next: P14 (export), P11, P9, P6, P12 (user), P14 (export), P11, P9, P6.
+- P14 done 30/11: duplicate report `data/duplicates_review.xlsx` (local) from the user's export; 189 groups (A 54 no-gift + donor, B 106 split giving, C 29). New P20: user reviews and decides merges.
+- Next: P20 (user review), P11, P9, P6; watch for the first Account/soft-credit gift (health check 9)., P12 (user), P14 (export), P11, P9, P6.
 
 ## Current state (2026-11-25, Session 8)
 - **P18 deployed in Zoho except the widget (D25).** Live: `mlf_aggregate_contact_giving` and `mlf_aggregate_account_giving` write `Soft_Credit_Total` (blank Soft_Credit_Amount = whole gift); `mlf_donation_trigger_aggregation` also refreshes the payer Account and the soft-credit Contact/Account; `mlf_nightly_giving_refresh` picks up soft-credit Contacts in `changed`, counts soft credits in the budget, new mode `softcredit`; `mlf_nightly_account_giving_refresh` includes soft-credit Accounts. Every paste checked by fingerprint (live = repo before, editor = repo after), 0 errors.
@@ -134,6 +135,9 @@
 - External callers of the Zoho functions (Zapier, Make, REST) cannot be seen from Zoho's screens; none are known.
 
 ## Session log
+### 2026-11-30 - Session 9: widget on Accounts, P19, P12, P14 (Opus 5.5)
+Widget uploaded by the user and added to Accounts (related list "Lifetime Giving"), verified on Visa Europe. 26/11 checks clean. P19 Benevity counting verified (no change). P12: user deleted 16 schedules + 9 functions, checked live. P14: `scripts/duplicate_report.py` + report on the user's export (189 groups). Model Claude Opus 5.5; tools Zoho MCP, Claude in Chrome. No record writes; one approved layout change (Accounts related list).
+
 ### 2026-11-25 - P18 soft credit totals deployed (Opus 5.5)
 Code (repo): soft credits in both aggregate functions, trigger, both nightly functions, `softcredit` mode, widget for Contacts + Accounts (e8668f8, 74057b2, fix 398dffe). Zoho (Chrome, user OK per step): 5 functions saved after fingerprint checks; tests on 2 Contacts, Visa Europe and one Donation via the trigger; dry runs; `softcredit` fill 110 + 107 + 24 = 241 updated, 0 errors. Bug found by COQL check: Contacts refreshed earlier today by the old code were skipped as "done today" (24, GBP 16,003.82); fixed and filled. Localhost fetch into the Zoho page is blocked (CSP): paste via setValue + fingerprint instead. Widget upload left for next session (step 6).
 ### 2026-11-25 - P17 soft credit amount, D24 (Opus 5.5)
